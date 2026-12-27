@@ -141,6 +141,7 @@ Dit is alleen nodig als je je auto of koffer wilt openen zonder vingerafdruk. De
 - Je kunt ook op het startscherm tikken in plaats van "Hey Auto" te zeggen.
 - **"De opdracht is verstuurd"** betekent dat Home Assistant ze kreeg. Kijk zelf of je auto het deed.
 - Na een herstart van je telefoon of een update open je de app en druk je weer op **Start**. Android laat dat niet vanzelf gebeuren.
+- Zeg je liever "Hi Mate"? Kies dat bij **Instellingen > Luisteren**. De app reageert altijd op één van de twee.
 - Reageert de app te vaak vanzelf, of net te weinig? Pas dan bij **Instellingen** de gevoeligheid aan.
 
 ## Slot en koffer
