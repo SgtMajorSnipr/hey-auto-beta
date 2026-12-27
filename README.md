@@ -133,11 +133,11 @@ Dit is alleen nodig als je je auto of koffer wilt openen zonder vingerafdruk. De
 
 ## Gebruiken
 
-1. Zeg "Hey Auto". De app zegt "Ik luister" en geeft een stijgende toon.
+1. Zeg "Hey Auto". De app geeft een stijgende toon. Wacht daarop voor je verder praat.
 2. Zeg wat je wilt. Je hoeft de zinnen niet exact te onthouden: "verwarm mijn zetel" werkt ook.
 3. Na een seconde stilte hoor je een dalende toon. Daarna antwoordt de app.
 
-- Je mag ook meteen doorpraten: "Hey Auto, verwarm de auto". Op Android 12 en ouder moet je op de toon wachten.
+- Je mag ook meteen doorpraten, zonder pauze: "Hey Auto, verwarm de auto". Op Android 12 en ouder moet je op de toon wachten.
 - Je kunt ook op het startscherm tikken in plaats van "Hey Auto" te zeggen.
 - **"De opdracht is verstuurd"** betekent dat Home Assistant ze kreeg. Kijk zelf of je auto het deed.
 - Na een herstart van je telefoon of een update open je de app en druk je weer op **Start**. Android laat dat niet vanzelf gebeuren.
