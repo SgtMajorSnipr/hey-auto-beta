@@ -56,6 +56,8 @@ De app spreekt en verstaat voorlopig alleen Nederlands.
 3. Android waarschuwt, omdat de app niet uit de Play Store komt. Sta installeren uit deze bron toe en ga terug.
 4. Tik op **Installeren** en daarna op **Openen**.
 
+De app heet op je telefoon **Hey Auto Bèta** en heeft een geel label op het icoon.
+
 Download de app alleen van deze pagina.
 
 ## Instellen, stap voor stap
