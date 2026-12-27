@@ -184,7 +184,10 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 - "Hey Auto" wordt op je telefoon zelf herkend. Er wordt geen geluid bewaard.
 - Wat je daarna zegt, gaat naar de spraakherkenning van je telefoon. Die is meestal van Google en kan online werken. Staat Nederlands
   op je telefoon geïnstalleerd, dan kun je bij **Instellingen > Spraakherkenning** kiezen voor **Op telefoon**.
-- De app praat met je eigen Home Assistant, en met GitHub om updates te zoeken. Er zijn geen reclame en geen trackers.
+- De app praat met je eigen Home Assistant, en met GitHub om updates te zoeken. Er is geen reclame en niemand volgt wat je doet.
+- Vertelt de app je voor het eerst iets over je auto, dan meldt ze ons één keer dat het werkt. Wij tellen alleen hoe vaak dat gebeurt.
+  Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je IP-adres, zoals bij elke website. Je kunt het uitzetten
+  tijdens het instellen of bij **Instellingen**.
 - Je token staat versleuteld op je telefoon. Je locatie wordt niet bewaard.
 - Zolang de app luistert, toont Android een microfoonicoon. Dat is normaal en kan niet uit. Met **Pauzeer** of **Stop** verdwijnt het.
 
