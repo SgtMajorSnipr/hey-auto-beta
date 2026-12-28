@@ -104,13 +104,14 @@ Er verschijnt **Verbonden**. Ga daarna terug met de pijl linksboven.
 
 ### Stap 3: zoek commando's
 
-1. Druk op **Zoek commando's**. De app zoekt de knoppen van je auto in Home Assistant.
+1. Druk op **Zoek commando's**. De app zoekt de knoppen van je auto in Home Assistant. Heb je meer dan één auto, kies dan eerst voor
+   welke.
 2. Zet uit wat je niet wilt gebruiken.
 3. Druk onderaan op de knop om ze toe te voegen.
 
 <img src="beelden/commandos-zoeken.webp" alt="De gevonden commando's" width="260">
 
-Vindt de app niets? Dan heten de knoppen bij jou anders. Ga naar **Commando's > Maak zelf een commando** en kies zelf de knop en de
+Vindt de app niets? Ze herkent voorlopig alleen de knoppen van LeapMotor Mate. Ga dan naar **Commando's > Maak zelf een commando** en kies zelf de knop en de
 zinnen.
 
 ### Stap 4: begin met luisteren
@@ -173,6 +174,9 @@ buiten gaan, lees je bij [Privacy](#privacy).
 - Noem je geen auto, dan kiest de app de auto die duidelijk het dichtst bij je staat.
 - Staan er meerdere dichtbij, of is de app niet zeker, dan vraagt ze "Voor welke wagen?". Antwoord met de naam, "de eerste" of "laat
   maar".
+- Geef elke auto een eigen naam en haar eigen sensoren. Zoek daarna per auto de commando's.
+- Bij slot en koffer hoor je om welke auto het gaat, voor je bevestigt.
+- Verwijder je een auto, dan verdwijnen ook haar commando's uit de app.
 - Bij "Waar is mijn auto?" kiest ze nooit zelf de dichtstbijzijnde, maar vraagt ze welke je zoekt.
 
 ## Slot en koffer
