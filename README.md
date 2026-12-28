@@ -18,6 +18,8 @@ vergrendeld is.
 - [Installeren](#installeren)
 - [Instellen, stap voor stap](#instellen-stap-voor-stap)
 - [Gebruiken](#gebruiken)
+- [Waar is mijn auto?](#waar-is-mijn-auto)
+- [Meer dan één auto](#meer-dan-één-auto)
 - [Slot en koffer](#slot-en-koffer)
 - [Onderweg gebruiken](#onderweg-gebruiken)
 - [Updates](#updates)
@@ -39,6 +41,7 @@ vergrendeld is.
 | "Zet de stoelverwarming aan" of "Koel de passagiersstoel" | Stoelverwarming en stoelkoeling, voor beide stoelen vooraan |
 | "Vergrendel de auto", "Ontgrendel de auto" of "Open de koffer" | Slot en koffer, met [extra controle](#slot-en-koffer) |
 | "Is het zonnescherm open?", "Is de auto op slot?", "Hoe warm is het binnen?" of "Wat is de bandenspanning?" | De app vertelt hoe je auto erbij staat |
+| "Waar is mijn auto?" of "Waar heb ik geparkeerd?" | Je hoort het adres, ziet een [kaartje](#waar-is-mijn-auto) en kunt ernaartoe navigeren |
 | "Welk uur is het?" of "Welke dag is het?" | Uur en datum |
 
 De app spreekt en verstaat voorlopig alleen Nederlands.
@@ -123,13 +126,15 @@ batterijgebruik van de app dan op **Onbeperkt**. Anders kan Android het luistere
 
 ### Stap 5: zet je locatie aan (mag je overslaan)
 
-Dit is alleen nodig als je je auto of koffer wilt openen zonder vingerafdruk. De app kijkt dan of je telefoon dicht bij je auto is.
+Je locatie is nodig om:
+
+- je auto of koffer te openen zonder vingerafdruk. De app kijkt dan of je telefoon dicht bij je auto is;
+- bij "Waar is mijn auto?" de afstand en de richting te tonen;
+- zelf de dichtstbijzijnde auto te kiezen, als je er meer dan één hebt.
 
 1. Druk op **Zet locatie aan**.
 2. Kies **Precies** en **Bij gebruik van de app**.
 3. Staat de locatie van je telefoon uit, druk dan nog eens. De app opent de juiste instelling van Android.
-
-<img src="beelden/locatie.webp" alt="De stap om locatie aan te zetten" width="260">
 
 **Klaar!** Zeg "Hey Auto, hoeveel batterij heb ik nog?"
 
@@ -145,6 +150,30 @@ Dit is alleen nodig als je je auto of koffer wilt openen zonder vingerafdruk. De
 - Na een herstart van je telefoon of een update open je de app en druk je weer op **Start**. Android laat dat niet vanzelf gebeuren.
 - Zeg je liever "Hi Mate"? Kies dat bij **Instellingen > Luisteren**. De app reageert altijd op één van de twee.
 - Reageert de app te vaak vanzelf, of net te weinig? Pas dan bij **Instellingen** de gevoeligheid aan.
+
+## Waar is mijn auto?
+
+Vraag "Waar is mijn auto?". De app opent, zegt het adres en vraagt of ze ernaartoe moet navigeren. Zeg "ja" na de toon, of druk op de
+knop. Op het scherm zie je een kaartje, met je auto in oranje en jezelf in blauw. Hou je telefoon plat voor je: de pijl wijst naar je
+auto. Wijst ze verkeerd, maak dan enkele keren een acht met je telefoon om het kompas te ijken.
+
+Stel dit één keer in, bij **Instellingen > Waar is mijn auto?**:
+
+1. Kies **Google Maps** of **Waze**.
+2. Druk op **Laat de app vanzelf openen** en sta **Weergeven op de voorgrond** toe. Doe je dat niet, dan krijg je een melding waar je
+   op tikt. Android laat apps anders niet uit zichzelf openen.
+3. Sta je locatie toe als je ook de afstand en de pijl wilt zien. Op het scherm met het kaartje staat er een knop voor.
+
+Is je telefoon vergrendeld, dan zegt de app niet waar je auto staat. Je ziet het na het ontgrendelen. Welke gegevens hiervoor naar
+buiten gaan, lees je bij [Privacy](#privacy).
+
+## Meer dan één auto
+
+- Noem je de auto, dan gaat het over die auto: "Verwarm de Volvo".
+- Noem je geen auto, dan kiest de app de auto die duidelijk het dichtst bij je staat.
+- Staan er meerdere dichtbij, of is de app niet zeker, dan vraagt ze "Voor welke wagen?". Antwoord met de naam, "de eerste" of "laat
+  maar".
+- Bij "Waar is mijn auto?" kiest ze nooit zelf de dichtstbijzijnde, maar vraagt ze welke je zoekt.
 
 ## Slot en koffer
 
@@ -191,6 +220,10 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
   Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je IP-adres, zoals bij elke website. Je kunt het uitzetten
   tijdens het instellen of bij **Instellingen**.
 - Je token staat versleuteld op je telefoon. Je locatie wordt niet bewaard.
+- Vraag je waar je auto is, dan stuurt je telefoon de plaats van je auto naar de adressendienst van Android, meestal van Google. Het
+  kaartje komt van [OpenStreetMap](https://www.openstreetmap.org/copyright). Die dienst ziet je IP-adres en welke stukjes kaart je
+  telefoon laadt, dus ongeveer waar jij en je auto zijn. De stukjes blijven tijdelijk op je telefoon staan. Google Maps of Waze krijgt de
+  plaats van je auto pas als je navigeert. Vraag je dit niet, dan gaat er niets van weg.
 - Zolang de app luistert, toont Android een microfoonicoon. Dat is normaal en kan niet uit. Met **Pauzeer** of **Stop** verdwijnt het.
 
 ## Er werkt iets niet
@@ -203,6 +236,8 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 | De app reageert niet op "Hey Auto" | Kijk of er **Zeg "Hey Auto"** op het startscherm staat. Zet de gevoeligheid op Hoog |
 | Ze stopt na een tijd met luisteren | Zet het batterijgebruik van de app op Onbeperkt |
 | "Sorry, dat heb ik niet verstaan" | Wacht op de stijgende toon. Kijk bij **Instellingen > Spraakherkenning** of Nederlands kan, en probeer **Online** |
+| De app opent niet bij "Waar is mijn auto?" | Tik op de melding, of sta **Weergeven op de voorgrond** toe bij **Instellingen > Waar is mijn auto?** |
+| De pijl wijst verkeerd | Hou je telefoon plat en maak enkele keren een acht om het kompas te ijken |
 | Het rijbereik is veel te hoog | Je koos de kilometerstand. Kies bij **Auto's** een andere sensor |
 | "De opdracht is verstuurd", maar er gebeurt niets | Probeer dezelfde knop in Home Assistant. Werkt die ook niet, dan ligt het niet aan Hey Auto |
 
