@@ -281,6 +281,12 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 Verantwoordelijk voor je gegevens is Erwin Dubois, de maker van Hey Auto. Vragen mail je naar hey.auto2027@gmail.com. Meer staat in de
 [privacytekst](https://hey-auto.ilumina.be/privacy.html).
 
+## Moet ik de sensoren en commando's zelf aanmaken?
+
+Nee. Die komen van LeapMotor Mate, die ze via MQTT aan Home Assistant doorgeeft. Vindt Hey Auto geen commando's, of staat er
+voor het rijbereik maar één keuze die 0,0 km toont, dan komt je auto meestal niet (volledig) via LeapMotor Mate binnen. Volg dan
+[de stappen voor LeapMotor Mate en MQTT](mate-en-mqtt.md).
+
 ## Er werkt iets niet
 
 | Wat zie of hoor je? | Probeer dit |
@@ -288,6 +294,7 @@ Verantwoordelijk voor je gegevens is Erwin Dubois, de maker van Hey Auto. Vragen
 | "Ik kan Home Assistant niet bereiken" | Kijk of je telefoon op je wifi zit en of het adres en de poort kloppen |
 | "Op dit adres antwoordt geen Home Assistant" | Neem alleen het begin van het adres over, tot en met `8123` |
 | "Home Assistant weigert het token" | Maak een nieuw token en plak het volledig |
+| Geen commando's gevonden, of rijbereik 0,0 | Zie [Moet ik de sensoren en commando's zelf aanmaken?](#moet-ik-de-sensoren-en-commandos-zelf-aanmaken) |
 | De app reageert niet op "Hey Auto" | Kijk of er **Zeg "Hey Auto"** op het startscherm staat. Zet de gevoeligheid op Hoog |
 | Ze stopt na een tijd met luisteren | Zet het batterijgebruik van de app op Onbeperkt |
 | "Sorry, dat heb ik niet verstaan" | Wacht op de stijgende toon. Kijk bij **Instellingen > Spraakherkenning** of Nederlands kan, en probeer **Online** |

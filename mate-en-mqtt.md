@@ -3,6 +3,8 @@
 Zo werkt het: LeapMotor Mate haalt de gegevens van je auto op, stuurt ze via een "broker" (Mosquitto) naar Home Assistant,
 en Hey Auto leest ze daar.
 
+**De sensoren en commando's maak je niet zelf aan.** Ze verschijnen vanzelf zodra deze stappen gedaan zijn.
+
 **Wat je nodig hebt:** Home Assistant OS (dan staat er onder Instellingen een onderdeel **Apps**, vroeger **Add-ons**)
 en een tweede Leapmotor-account.
 
