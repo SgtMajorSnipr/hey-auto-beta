@@ -44,7 +44,7 @@ vergrendeld is.
 | "Waar is mijn auto?" of "Waar heb ik geparkeerd?" | Je hoort het adres, ziet een [kaartje](#waar-is-mijn-auto) en kunt ernaartoe navigeren |
 | "Welk uur is het?" of "Welke dag is het?" | Uur en datum |
 
-De app spreekt en verstaat voorlopig alleen Nederlands.
+Alle zinnen staan bij [Alles wat je kunt zeggen](#alles-wat-je-kunt-zeggen). De app spreekt en verstaat voorlopig alleen Nederlands.
 
 ## Wat heb je nodig?
 
@@ -149,8 +149,53 @@ Je locatie is nodig om:
 - Je kunt ook op het startscherm tikken in plaats van "Hey Auto" te zeggen.
 - **"De opdracht is verstuurd"** betekent dat Home Assistant ze kreeg. Kijk zelf of je auto het deed.
 - Na een herstart van je telefoon of een update open je de app en druk je weer op **Start**. Android laat dat niet vanzelf gebeuren.
-- Zeg je liever "Hi Mate"? Kies dat bij **Instellingen > Luisteren**. De app reageert altijd op één van de twee.
+- Zeg je liever iets anders dan "Hey Auto"? Dat [kan](#een-ander-wakeword).
 - Reageert de app te vaak vanzelf, of net te weinig? Pas dan bij **Instellingen** de gevoeligheid aan.
+
+## Een ander wakeword
+
+Bij **Instellingen > Luisteren** kies je "Hey Auto" of "Hi Mate". Je kunt ook zelf iets kiezen, zoals "Hey Bliksem". Dat is een proef,
+dus laat zeker weten hoe goed het bij jou werkt.
+
+1. Druk op **Maak een eigen wakeword** en typ je zin.
+2. Zeg ze vijf keer, telkens een beetje anders: gewoon, sneller, zachter en van iets verder.
+3. De app leert ze op je telefoon. Dat kan een minuut duren.
+4. Druk op **Probeer** en zeg je zin. Hoort de app je, druk dan op **Gebruik**.
+
+**Kies een duidelijke zin.**
+
+- Goed: "Hey Bliksem". Twee of drie woorden die je anders nooit na elkaar zegt.
+- Niet goed: "Max" of "Goeiemorgen". Te kort of te gewoon, dus de app zou vaak vanzelf reageren.
+
+De app leert jouw stem en hoort andere mensen minder goed. Gebruiken jullie de app met twee, spreek de zin dan om de beurt in. De app
+reageert altijd op één wakeword tegelijk.
+
+<img src="beelden/eigen-wakeword.webp" alt="Een eigen wakeword kiezen" width="260">
+
+## Alles wat je kunt zeggen
+
+Deze lijst staat ook in de app, bij **Commando's**. Daar zie je bij elke zin voor welke auto ze werkt, als dat niet voor al je auto's
+zo is.
+
+**Deze commando's voeg je eerst toe**, als je auto de knop heeft. Dat kan met **Voeg toe** in de lijst, of allemaal tegelijk met
+**Zoek commando's**.
+
+- Verwarming en airco: "Verwarm de auto", "Koel de auto", "Zet de airco aan", "Zet de airco uit"
+- Zonnescherm: "Open het zonnescherm", "Sluit het zonnescherm"
+- Je eigen stoel: "Zet de stoelverwarming aan", "Zet de stoelverwarming uit", "Zet de stoelkoeling aan", "Zet de stoelkoeling uit"
+- Passagiersstoel: "Verwarm de passagiersstoel", "Zet de stoelverwarming van de passagier uit", "Koel de passagiersstoel",
+  "Zet de stoelkoeling van de passagier uit"
+- Slot en koffer: "Vergrendel de auto", "Ontgrendel de auto", "Open de koffer", "Sluit de koffer"
+
+**Deze vragen zijn ingebouwd.** Wat Home Assistant niet weet, kan de app niet zeggen.
+
+- Batterij en laden: "Hoeveel batterij heb ik nog?", "Hoe ver kan ik nog rijden?", "Is de auto aan het laden?",
+  "Zit de laadkabel in?"
+- Hoe staat je auto erbij: "Is de auto op slot?", "Zijn alle deuren dicht?", "Zijn alle ramen dicht?", "Is de koffer open?",
+  "Is het zonnescherm open?", "Staat de airco aan?", "Hoe warm is het binnen?", "Staat de stoelverwarming aan?",
+  "Staat de stoelkoeling aan?", "Wat is de bandenspanning?", "Wat is de kilometerstand?"
+- Waar: "Waar is mijn auto?", "Waar heb ik geparkeerd?"
+- Algemeen: "Welk uur is het?", "Welke dag is het?"
 
 ## Waar is mijn auto?
 
@@ -216,7 +261,8 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 
 ## Privacy
 
-- "Hey Auto" wordt op je telefoon zelf herkend. Er wordt geen geluid bewaard.
+- "Hey Auto" wordt op je telefoon zelf herkend. Er wordt geen geluid bewaard. Maak je een eigen wakeword, dan leert je telefoon dat zelf.
+  Je opnames gaan nergens heen en worden na het leren gewist.
 - Wat je daarna zegt, gaat naar de spraakherkenning van je telefoon. Die is meestal van Google en kan online werken. Staat Nederlands
   op je telefoon geïnstalleerd, dan kun je bij **Instellingen > Spraakherkenning** kiezen voor **Op telefoon**.
 - De app praat met je eigen Home Assistant, en met GitHub om updates te zoeken. Er is geen reclame en niemand volgt wat je doet.
