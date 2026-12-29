@@ -223,6 +223,7 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 - Vertelt de app je voor het eerst iets over je auto, dan meldt ze ons één keer dat het werkt. Wij tellen alleen hoe vaak dat gebeurt.
   Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je IP-adres, zoals bij elke website. Je kunt het uitzetten
   tijdens het instellen of bij **Instellingen**.
+- Op je telefoon staat een logboek om fouten te zoeken, met ook wat de app verstond. Die tekst wist ze na 7 dagen.
 - Je token staat versleuteld op je telefoon. Je locatie wordt niet bewaard.
 - Vraag je waar je auto is, dan stuurt je telefoon de plaats van je auto naar de adressendienst van Android, meestal van Google. Het
   kaartje komt van [OpenStreetMap](https://www.openstreetmap.org/copyright). Die dienst ziet je IP-adres en welke stukjes kaart je
@@ -250,8 +251,8 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 1. Ga in de app naar **Instellingen > Diagnose** en druk op **Bèta-bugreport**. Je browser opent een melding met je versie, je telefoon
    en de laatste regels van het logboek al ingevuld. Je hebt een GitHub-account nodig.
 2. Schrijf wat je zei, wat je verwachtte en wat er gebeurde.
-3. **Kijk alles na voor je verstuurt, want iedereen kan je melding lezen.** In het logboek staat ook wat je zei. Haal weg wat je niet
-   wilt delen, en zet er nooit een token, wachtwoord, adres of nummerplaat in.
+3. **Kijk alles na voor je verstuurt, want iedereen kan je melding lezen.** Wat je zei, staat er niet in. Verstaat de app je
+   verkeerd, dan kun je dat zelf aanzetten met **Ook meesturen wat ik zei**. Haal weg wat je niet wilt delen, en zet er nooit een token, wachtwoord, adres of nummerplaat in.
 
 Zonder de app kan het ook: [maak hier een melding](https://github.com/SgtMajorSnipr/hey-auto-beta/issues/new).
 
