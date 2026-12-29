@@ -122,8 +122,8 @@ zinnen.
 
 <img src="beelden/luisteren.webp" alt="De stap om te beginnen met luisteren" width="260">
 
-Doe daarna nog dit: ga naar **Instellingen** en kijk bij **Batterij van je telefoon**. Staat er een waarschuwing, zet het
-batterijgebruik van de app dan op **Onbeperkt**. Anders kan Android het luisteren na een tijd stoppen.
+Doe daarna nog dit: ga naar **Instellingen**. Staat er bovenaan "Android kan de app stoppen", druk dan op **Los op** en zet het
+batterijgebruik van de app op **Onbeperkt**. Anders kan Android het luisteren na een tijd stoppen.
 
 ### Stap 5: zet je locatie aan (mag je overslaan)
 
@@ -150,11 +150,11 @@ Je locatie is nodig om:
 - **"De opdracht is verstuurd"** betekent dat Home Assistant ze kreeg. Kijk zelf of je auto het deed.
 - Na een herstart van je telefoon of een update open je de app en druk je weer op **Start**. Android laat dat niet vanzelf gebeuren.
 - Zeg je liever iets anders dan "Hey Auto"? Dat [kan](#een-ander-wakeword).
-- Reageert de app te vaak vanzelf, of net te weinig? Pas dan bij **Instellingen** de gevoeligheid aan.
+- Reageert de app te vaak vanzelf, of net te weinig? Pas dan bij **Instellingen > Wakeword** de gevoeligheid aan.
 
 ## Een ander wakeword
 
-Bij **Instellingen > Luisteren** kies je "Hey Auto" of "Hi Mate". Je kunt ook zelf iets kiezen, zoals "Hey Bliksem". Dat is een proef,
+Bij **Instellingen > Wakeword** kies je "Hey Auto" of "Hi Mate". Je kunt ook zelf iets kiezen, zoals "Hey Bliksem". Dat is een proef,
 dus laat zeker weten hoe goed het bij jou werkt.
 
 1. Druk op **Maak een eigen wakeword** en typ je zin.
@@ -203,7 +203,7 @@ Vraag "Waar is mijn auto?". De app opent, zegt het adres en vraagt of ze ernaart
 knop. Op het scherm zie je een kaartje, met je auto in oranje en jezelf in blauw. Hou je telefoon plat voor je: de pijl wijst naar je
 auto. Wijst ze verkeerd, maak dan enkele keren een acht met je telefoon om het kompas te ijken.
 
-Stel dit één keer in, bij **Instellingen > Waar is mijn auto?**:
+Stel dit één keer in, bij **Instellingen > Navigatie**:
 
 1. Kies **Google Maps** of **Waze**.
 2. Druk op **Laat de app vanzelf openen** en sta **Weergeven op de voorgrond** toe. Doe je dat niet, dan krijg je een melding waar je
@@ -268,7 +268,7 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 - De app praat met je eigen Home Assistant, en met GitHub om updates te zoeken. Er is geen reclame en niemand volgt wat je doet.
 - Vertelt de app je voor het eerst iets over je auto, dan meldt ze ons één keer dat het werkt. Wij tellen alleen hoe vaak dat gebeurt.
   Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je IP-adres, zoals bij elke website. Je kunt het uitzetten
-  tijdens het instellen of bij **Instellingen**.
+  tijdens het instellen of bij **Instellingen > Gegevens delen**.
 - Op je telefoon staat een logboek om fouten te zoeken, met ook wat de app verstond. Die tekst wist ze na 7 dagen.
 - Je token staat versleuteld op je telefoon. Je locatie wordt niet bewaard.
 - Vraag je waar je auto is, dan stuurt je telefoon de plaats van je auto naar de adressendienst van Android, meestal van Google. Het
@@ -287,14 +287,14 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 | De app reageert niet op "Hey Auto" | Kijk of er **Zeg "Hey Auto"** op het startscherm staat. Zet de gevoeligheid op Hoog |
 | Ze stopt na een tijd met luisteren | Zet het batterijgebruik van de app op Onbeperkt |
 | "Sorry, dat heb ik niet verstaan" | Wacht op de stijgende toon. Kijk bij **Instellingen > Spraakherkenning** of Nederlands kan, en probeer **Online** |
-| De app opent niet bij "Waar is mijn auto?" | Tik op de melding, of sta **Weergeven op de voorgrond** toe bij **Instellingen > Waar is mijn auto?** |
+| De app opent niet bij "Waar is mijn auto?" | Tik op de melding, of sta **Weergeven op de voorgrond** toe bij **Instellingen > Navigatie** |
 | De pijl wijst verkeerd | Hou je telefoon plat en maak enkele keren een acht om het kompas te ijken |
 | Het rijbereik is veel te hoog | Je koos de kilometerstand. Kies bij **Auto's** een andere sensor |
 | "De opdracht is verstuurd", maar er gebeurt niets | Probeer dezelfde knop in Home Assistant. Werkt die ook niet, dan ligt het niet aan Hey Auto |
 
 ## Een probleem melden
 
-1. Ga in de app naar **Instellingen > Diagnose** en druk op **Bèta-bugreport**. Je browser opent een melding met je versie, je telefoon
+1. Ga in de app naar **Instellingen > Problemen oplossen** en druk op **Bèta-bugreport**. Je browser opent een melding met je versie, je telefoon
    en de laatste regels van het logboek al ingevuld. Je hebt een GitHub-account nodig.
 2. Schrijf wat je zei, wat je verwachtte en wat er gebeurde.
 3. **Kijk alles na voor je verstuurt, want iedereen kan je melding lezen.** Wat je zei, staat er niet in. Verstaat de app je
