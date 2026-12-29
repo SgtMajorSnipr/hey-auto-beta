@@ -25,7 +25,7 @@ votre téléphone est verrouillé.
 - [Utilisation](#utilisation)
 - [Où est ma voiture ?](#où-est-ma-voiture-)
 - [Plusieurs voitures](#plusieurs-voitures)
-- [Serrure et coffre](#serrure-et-coffre)
+- [Verrouillage et coffre](#verrouillage-et-coffre)
 - [En déplacement](#en-déplacement)
 - [Mises à jour](#mises-à-jour)
 - [Vie privée](#vie-privée)
@@ -44,7 +44,7 @@ votre téléphone est verrouillé.
 | « Zet de airco aan » / « Zet de airco uit » | Climatisation activée ou coupée |
 | « Open het zonnescherm » / « Sluit het zonnescherm » | Pare-soleil ouvert ou fermé |
 | « Zet de stoelverwarming aan » (siège chauffant) ou « Koel de passagiersstoel » (ventile le siège passager) | Chauffage et ventilation des deux sièges avant |
-| « Vergrendel de auto » (verrouille), « Ontgrendel de auto » (déverrouille) ou « Open de koffer » (ouvre le coffre) | Serrure et coffre, avec une [vérification en plus](#serrure-et-coffre) |
+| « Vergrendel de auto » (verrouille), « Ontgrendel de auto » (déverrouille) ou « Open de koffer » (ouvre le coffre) | Verrouillage et coffre, avec une [vérification en plus](#verrouillage-et-coffre) |
 | « Is het zonnescherm open? », « Is de auto op slot? » (est-elle fermée à clé), « Hoe warm is het binnen? » (température) ou « Wat is de bandenspanning? » (pression des pneus) | L'application vous dit l'état de la voiture |
 | « Waar is mijn auto? » (où est ma voiture) ou « Waar heb ik geparkeerd? » | Vous entendez l'adresse, voyez une [carte](#où-est-ma-voiture-) et pouvez y naviguer |
 | « Welk uur is het? » (quelle heure est-il) ou « Welke dag is het? » (quel jour) | Heure et date |
@@ -85,10 +85,10 @@ l'application sans votre mot de passe.
 2. Cliquez sur votre nom en bas à gauche et choisissez **Sécurité**.
 3. Allez à **Jetons d'accès longue durée** et créez un jeton nommé *Hey Auto*.
 4. Copiez le jeton tout de suite. Home Assistant ne le montre qu'une fois.
-5. Dans l'application, appuyez sur **Verbind Home Assistant** (relier Home Assistant).
-6. Sous **Adres thuis** (adresse à la maison), saisissez le début de l'adresse de votre navigateur, par exemple
+5. Dans l'application, appuyez sur **Verbind Home Assistant** (se connecter à Home Assistant).
+6. Sous **Adres thuis** (adresse du serveur à domicile), saisissez le début de l'adresse de votre navigateur, par exemple
    `http://192.168.1.100:8123`. Laissez de côté ce qui suit `8123`.
-7. Laissez **Adres onderweg** (adresse en déplacement) vide pour l'instant.
+7. Laissez **Adres onderweg** (adresse du serveur à distance) vide pour l'instant.
 8. Collez le jeton sous **Toegangstoken** et appuyez sur **Bewaar en test** (enregistrer et tester).
 
 **Verbonden** (connecté) apparaît. Revenez avec la flèche en haut à gauche.
@@ -119,12 +119,12 @@ l'application sans votre mot de passe.
 <img src="beelden/commandos-zoeken.webp" alt="Les commandes trouvées" width="260">
 
 L'application ne trouve rien ? Pour l'instant elle ne reconnaît que les boutons de LeapMotor Mate. Allez à **Commando's > Maak zelf
-een commando** (créer une commande) et choisissez vous-même le bouton et les phrases.
+een commando** (créer une commande personnalisée) et choisissez vous-même le bouton et les phrases.
 
 ### Étape 4 : commencez à écouter
 
 1. Lisez l'explication et appuyez sur **Start**.
-2. Android demande si l'application peut utiliser le micro. Choisissez **Lorsque vous utilisez l'application**.
+2. Android demande si l'application peut utiliser le micro. Choisissez **Lorsque l'appli est utilisée**.
 3. Autorisez aussi les notifications. Vous voyez ainsi toujours qu'elle écoute, et pouvez l'arrêter là.
 
 <img src="beelden/luisteren.webp" alt="L'étape pour commencer à écouter" width="260">
@@ -142,7 +142,7 @@ La localisation sert à :
 - choisir elle-même la voiture la plus proche, si vous en avez plusieurs.
 
 1. Appuyez sur **Zet locatie aan** (activer la localisation).
-2. Choisissez **Exacte** et **Lorsque vous utilisez l'application**.
+2. Choisissez **Position précise** et **Lorsque l'appli est utilisée**.
 3. Si la localisation du téléphone est coupée, appuyez encore. L'application ouvre le bon réglage d'Android.
 
 **Terminé !** Dites « Hey Auto, hoeveel batterij heb ik nog? »
@@ -158,18 +158,18 @@ La localisation sert à :
 - **« De opdracht is verstuurd »** (la commande est envoyée) signifie que Home Assistant l'a reçue. Vérifiez que la voiture l'a fait.
 - Après un redémarrage du téléphone ou une mise à jour, ouvrez l'application et appuyez à nouveau sur **Start**. Android ne le permet
   pas automatiquement.
-- Vous préférez dire autre chose que « Hey Auto » ? [C'est possible](#un-autre-mot-de-réveil).
+- Vous préférez dire autre chose que « Hey Auto » ? [C'est possible](#un-autre-mot-dactivation).
 - L'application réagit trop souvent ou trop peu ? Réglez la sensibilité sous **Instellingen > Wakeword**.
 
-## Un autre mot de réveil
+## Un autre mot d'activation
 
 Sous **Instellingen > Wakeword**, choisissez « Hey Auto » ou « Hi Mate ». Vous pouvez aussi choisir le vôtre, comme « Hey Bliksem ».
 C'est un essai, dites-nous donc si cela marche bien chez vous.
 
-1. Appuyez sur **Maak een eigen wakeword** (créer son mot de réveil) et tapez votre phrase.
+1. Appuyez sur **Maak een eigen wakeword** (créer un mot d'activation personnalisé) et tapez votre phrase.
 2. Dites-la cinq fois, un peu différemment : normalement, plus vite, plus bas et d'un peu plus loin.
 3. L'application l'apprend sur votre téléphone. Cela peut prendre une minute.
-4. Appuyez sur **Probeer** (essayer) et dites la phrase. Si elle vous entend, appuyez sur **Gebruik** (utiliser).
+4. Appuyez sur **Probeer** (tester) et dites la phrase. Si elle vous entend, appuyez sur **Gebruik** (utiliser).
 
 **Choisissez une phrase claire.**
 
@@ -177,9 +177,9 @@ C'est un essai, dites-nous donc si cela marche bien chez vous.
 - Pas bien : « Max » ou « Goeiemorgen ». Trop court ou trop courant, l'application réagirait souvent toute seule.
 
 L'application apprend votre voix et entend moins bien les autres. Si vous êtes deux, dites la phrase à tour de rôle. Elle réagit
-toujours à un seul mot de réveil à la fois.
+toujours à un seul mot d'activation à la fois.
 
-<img src="beelden/eigen-wakeword.webp" alt="Choisir son mot de réveil" width="260">
+<img src="beelden/eigen-wakeword.webp" alt="Choisir son mot d'activation" width="260">
 
 ## Tout ce que vous pouvez dire
 
@@ -194,7 +194,7 @@ n'est pas pour toutes.
 - Votre siège : « Zet de stoelverwarming aan », « Zet de stoelverwarming uit », « Zet de stoelkoeling aan », « Zet de stoelkoeling uit »
 - Siège passager : « Verwarm de passagiersstoel », « Zet de stoelverwarming van de passagier uit », « Koel de passagiersstoel »,
   « Zet de stoelkoeling van de passagier uit »
-- Serrure et coffre : « Vergrendel de auto », « Ontgrendel de auto », « Open de koffer », « Sluit de koffer »
+- Verrouillage et coffre : « Vergrendel de auto », « Ontgrendel de auto », « Open de koffer », « Sluit de koffer »
 
 **Ces questions sont intégrées.** Ce que Home Assistant ne sait pas, l'application ne peut pas le dire.
 
@@ -215,7 +215,7 @@ flèche indique la voiture. Si elle se trompe, faites quelques huit avec le tél
 Réglez cela une fois, sous **Instellingen > Navigatie** (navigation) :
 
 1. Choisissez **Google Maps** ou **Waze**.
-2. Appuyez sur **Laat de app vanzelf openen** (laisser l'application s'ouvrir) et autorisez **Superposition aux autres applications**.
+2. Appuyez sur **Laat de app vanzelf openen** (ouvrir l'appli automatiquement) et autorisez **Superposition sur d'autres applis**.
    Sinon vous recevez une notification à toucher. Android ne laisse pas les applications s'ouvrir seules.
 3. Autorisez la localisation si vous voulez aussi la distance et la flèche. L'écran de la carte a un bouton pour cela.
 
@@ -233,7 +233,7 @@ pour cela sont décrites sous [Vie privée](#vie-privée).
 - Si vous supprimez une voiture, ses commandes disparaissent aussi.
 - Pour « Waar is mijn auto? », elle ne choisit jamais la plus proche d'elle-même, mais demande laquelle vous cherchez.
 
-## Serrure et coffre
+## Verrouillage et coffre
 
 Verrouiller est toujours possible. Pour déverrouiller et pour le coffre, vous choisissez ce que l'application demande, sous
 **Instellingen > Slot en koffer** :
@@ -243,8 +243,8 @@ Verrouiller est toujours possible. Pour déverrouiller et pour le coffre, vous c
 | Choix | Ce qui se passe | Où |
 |---|---|---|
 | **Vingerafdruk** (empreinte, par défaut) | Vous touchez la notification et confirmez avec l'empreinte ou le verrouillage d'écran | Partout |
-| **Gesproken code** (code parlé) | L'application demande votre code et vous dites les chiffres. Une personne à côté peut les entendre | Seulement près de la voiture |
-| **Niets vragen** (ne rien demander) | L'application ouvre tout de suite, même écran verrouillé | Seulement près de la voiture |
+| **Gesproken code** (code vocal) | L'application demande votre code et vous dites les chiffres. Une personne à côté peut les entendre | Seulement près de la voiture |
+| **Niets vragen** (sans confirmation) | L'application ouvre tout de suite, même écran verrouillé | Seulement près de la voiture |
 
 « Près de la voiture » signifie environ 100 mètres. En cas de doute, l'application demande quand même l'empreinte.
 
@@ -273,7 +273,7 @@ réglages sont conservés.
 
 ## Vie privée
 
-- « Hey Auto » est reconnu sur le téléphone même. Aucun son n'est conservé. Si vous créez votre mot de réveil, le téléphone l'apprend
+- « Hey Auto » est reconnu sur le téléphone même. Aucun son n'est conservé. Si vous créez votre mot d'activation, le téléphone l'apprend
   lui-même. Vos enregistrements ne vont nulle part et sont effacés après l'apprentissage.
 - Ce que vous dites ensuite va à la reconnaissance vocale du téléphone. C'est généralement celle de Google, qui peut fonctionner en
   ligne. Si le néerlandais est installé, vous pouvez choisir **Op telefoon** (sur le téléphone) sous **Instellingen >
@@ -314,7 +314,7 @@ alors [les étapes pour LeapMotor Mate et MQTT](mate-en-mqtt.fr.md).
 | L'application ne réagit pas à « Hey Auto » | Vérifiez que l'accueil affiche **Zeg "Hey Auto"**. Mettez la sensibilité sur **Hoog** (haute) |
 | Elle arrête d'écouter après un moment | Mettez l'utilisation de la batterie sur Sans restriction |
 | « Sorry, dat heb ik niet verstaan » (je n'ai pas compris) | Attendez le son montant. Vérifiez sous **Instellingen > Spraakherkenning** que le néerlandais est possible, et essayez **Online** |
-| L'application ne s'ouvre pas pour « Waar is mijn auto? » | Touchez la notification, ou autorisez **Superposition aux autres applications** sous **Instellingen > Navigatie** |
+| L'application ne s'ouvre pas pour « Waar is mijn auto? » | Touchez la notification, ou autorisez **Superposition sur d'autres applis** sous **Instellingen > Navigatie** |
 | La flèche se trompe | Tenez le téléphone à plat et faites quelques huit |
 | L'autonomie est beaucoup trop élevée | Vous avez choisi le kilométrage. Prenez un autre capteur sous **Auto's** |
 | « De opdracht is verstuurd », mais rien ne se passe | Essayez le même bouton dans Home Assistant. S'il ne marche pas non plus, Hey Auto n'est pas en cause |

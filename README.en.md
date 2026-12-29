@@ -25,7 +25,7 @@ is locked.
 - [Using it](#using-it)
 - [Where is my car?](#where-is-my-car)
 - [More than one car](#more-than-one-car)
-- [Lock and boot](#lock-and-boot)
+- [Locks and boot](#locks-and-boot)
 - [Using it away from home](#using-it-away-from-home)
 - [Updates](#updates)
 - [Privacy](#privacy)
@@ -44,7 +44,7 @@ is locked.
 | "Zet de airco aan" / "Zet de airco uit" | Air conditioning on or off |
 | "Open het zonnescherm" / "Sluit het zonnescherm" | Sunshade open or closed |
 | "Zet de stoelverwarming aan" (seat heating on) or "Koel de passagiersstoel" (cool the passenger seat) | Seat heating and cooling, both front seats |
-| "Vergrendel de auto" (lock), "Ontgrendel de auto" (unlock) or "Open de koffer" (open the boot) | Lock and boot, with an [extra check](#lock-and-boot) |
+| "Vergrendel de auto" (lock), "Ontgrendel de auto" (unlock) or "Open de koffer" (open the boot) | Locks and boot, with an [extra check](#locks-and-boot) |
 | "Is het zonnescherm open?", "Is de auto op slot?" (is the car locked), "Hoe warm is het binnen?" (how warm is it inside) or "Wat is de bandenspanning?" (tyre pressure) | The app tells you the state of your car |
 | "Waar is mijn auto?" (where is my car) or "Waar heb ik geparkeerd?" (where did I park) | You hear the address, see a [map](#where-is-my-car) and can navigate there |
 | "Welk uur is het?" (what time is it) or "Welke dag is het?" (what day is it) | Time and date |
@@ -84,10 +84,10 @@ The app needs the address of your Home Assistant and a token. A token is a long 
 2. Click your name at the bottom left and choose **Security**.
 3. Go to **Long-lived access tokens** and create a new token named *Hey Auto*.
 4. Copy the token straight away. Home Assistant shows it only once.
-5. In the app, press **Verbind Home Assistant** (connect Home Assistant).
-6. Under **Adres thuis** (home address), enter the start of the address in your browser, for example `http://192.168.1.100:8123`.
+5. In the app, press **Verbind Home Assistant** (connect to Home Assistant).
+6. Under **Adres thuis** (home server address), enter the start of the address in your browser, for example `http://192.168.1.100:8123`.
    Leave out what comes after `8123`.
-7. Leave **Adres onderweg** (address away from home) empty for now.
+7. Leave **Adres onderweg** (remote server address) empty for now.
 8. Paste the token under **Toegangstoken** and press **Bewaar en test** (save and test).
 
 **Verbonden** (connected) appears. Then go back with the arrow at the top left.
@@ -118,7 +118,7 @@ The app needs the address of your Home Assistant and a token. A token is a long 
 <img src="beelden/commandos-zoeken.webp" alt="The commands found" width="260">
 
 Does the app find nothing? For now it only recognises the buttons of LeapMotor Mate. Go to **Commando's > Maak zelf een commando**
-(make your own command) and choose the button and sentences yourself.
+(create a custom command) and choose the button and sentences yourself.
 
 ### Step 4: start listening
 
@@ -163,7 +163,7 @@ Your location is needed to:
 Under **Instellingen > Wakeword** you choose "Hey Auto" or "Hi Mate". You can also choose something yourself, such as "Hey Bliksem".
 This is a trial, so let us know how well it works for you.
 
-1. Press **Maak een eigen wakeword** (make your own wake word) and type your phrase.
+1. Press **Maak een eigen wakeword** (create a custom wake word) and type your phrase.
 2. Say it five times, a little differently each time: normal, faster, softer and from a bit further away.
 3. The app learns it on your phone. This can take a minute.
 4. Press **Probeer** (try) and say your phrase. If the app hears you, press **Gebruik** (use).
@@ -190,7 +190,7 @@ commando's**.
 - Your own seat: "Zet de stoelverwarming aan", "Zet de stoelverwarming uit", "Zet de stoelkoeling aan", "Zet de stoelkoeling uit"
 - Passenger seat: "Verwarm de passagiersstoel", "Zet de stoelverwarming van de passagier uit", "Koel de passagiersstoel",
   "Zet de stoelkoeling van de passagier uit"
-- Lock and boot: "Vergrendel de auto", "Ontgrendel de auto", "Open de koffer", "Sluit de koffer"
+- Locks and boot: "Vergrendel de auto", "Ontgrendel de auto", "Open de koffer", "Sluit de koffer"
 
 **These questions are built in.** What Home Assistant does not know, the app cannot tell.
 
@@ -211,7 +211,7 @@ to your car. If it points wrong, move your phone in a figure of eight a few time
 Set this up once, under **Instellingen > Navigatie** (navigation):
 
 1. Choose **Google Maps** or **Waze**.
-2. Press **Laat de app vanzelf openen** (let the app open by itself) and allow **Display over other apps**. Otherwise you get a
+2. Press **Laat de app vanzelf openen** (open the app automatically) and allow **Display over other apps**. Otherwise you get a
    notification to tap. Android does not let apps open by themselves.
 3. Allow location if you also want the distance and arrow. The map screen has a button for it.
 
@@ -229,7 +229,7 @@ under [Privacy](#privacy).
 - If you remove a car, its commands disappear from the app too.
 - For "Waar is mijn auto?" it never picks the closest itself, but asks which one you are looking for.
 
-## Lock and boot
+## Locks and boot
 
 Locking is always possible. For unlocking and the boot you choose what the app asks, under **Instellingen > Slot en koffer**:
 
@@ -239,7 +239,7 @@ Locking is always possible. For unlocking and the boot you choose what the app a
 |---|---|---|
 | **Vingerafdruk** (fingerprint, default) | You tap the notification and confirm with your fingerprint or screen lock | Anywhere |
 | **Gesproken code** (spoken code) | The app asks your code and you say the digits. Someone next to you can hear them | Only near your car |
-| **Niets vragen** (ask nothing) | The app opens straight away, even with a locked screen | Only near your car |
+| **Niets vragen** (no confirmation) | The app opens straight away, even with a locked screen | Only near your car |
 
 Near your car is about 100 metres. If the app is not sure, it asks for your fingerprint anyway.
 
