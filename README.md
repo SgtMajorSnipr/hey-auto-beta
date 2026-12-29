@@ -266,9 +266,9 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
 - Wat je daarna zegt, gaat naar de spraakherkenning van je telefoon. Die is meestal van Google en kan online werken. Staat Nederlands
   op je telefoon geïnstalleerd, dan kun je bij **Instellingen > Spraakherkenning** kiezen voor **Op telefoon**.
 - De app praat met je eigen Home Assistant, en met GitHub om updates te zoeken. Er is geen reclame en niemand volgt wat je doet.
-- Vertelt de app je voor het eerst iets over je auto, dan meldt ze ons één keer dat het werkt. Wij tellen alleen hoe vaak dat gebeurt.
-  Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je IP-adres, zoals bij elke website. Je kunt het uitzetten
-  tijdens het instellen of bij **Instellingen > Gegevens delen**.
+- De app vraagt je of ze mag melden dat het werkt. Zeg je ja, dan meldt ze dat één keer, wanneer ze je voor het eerst iets over je
+  auto vertelt. Wij tellen alleen hoe vaak dat gebeurt. Er gaat niets mee over jou, je auto of je telefoon. De server ziet wel je
+  IP-adres, zoals bij elke website. Je kunt je keuze veranderen bij **Instellingen > Gegevens delen**, zolang er niets gemeld is.
 - Op je telefoon staat een logboek om fouten te zoeken, met ook wat de app verstond. Die tekst wist ze na 7 dagen.
 - Je token staat versleuteld op je telefoon. Je locatie wordt niet bewaard.
 - Vraag je waar je auto is, dan stuurt je telefoon de plaats van je auto naar de adressendienst van Android, meestal van Google. Het
@@ -276,6 +276,9 @@ van Android. De eerste keer vraagt Android of Hey Auto apps mag installeren. Je 
   telefoon laadt, dus ongeveer waar jij en je auto zijn. De stukjes blijven tijdelijk op je telefoon staan. Google Maps of Waze krijgt de
   plaats van je auto pas als je navigeert. Vraag je dit niet, dan gaat er niets van weg.
 - Zolang de app luistert, toont Android een microfoonicoon. Dat is normaal en kan niet uit. Met **Pauzeer** of **Stop** verdwijnt het.
+
+Verantwoordelijk voor je gegevens is Erwin Dubois, de maker van Hey Auto. Vragen mail je naar hey.auto2027@gmail.com. Meer staat in de
+[privacytekst](https://hey-auto.ilumina.be/privacy.html).
 
 ## Er werkt iets niet
 
