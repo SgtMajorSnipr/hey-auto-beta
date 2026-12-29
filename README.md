@@ -1,3 +1,5 @@
+**Nederlands** · [English](README.en.md) · [Français](README.fr.md)
+
 # Hey Auto, testversie
 
 Praat met je Leapmotor via je eigen Home Assistant. Zeg "Hey Auto" en daarna wat je wilt weten of doen, ook als je telefoon
