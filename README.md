@@ -50,6 +50,7 @@ Alle zinnen staan bij [Alles wat je kunt zeggen](#alles-wat-je-kunt-zeggen). De 
 
 - Een telefoon met Android 10 of nieuwer. Een iPhone kan niet.
 - Een werkende [Home Assistant](https://www.home-assistant.io/) met LeapMotor Mate, waar je auto al in staat.
+  Staat je auto er nog niet in? Volg dan [de stappen voor LeapMotor Mate en MQTT](mate-en-mqtt.md).
 - Een spraakdienst op je telefoon die Nederlands verstaat. Op de meeste telefoons is dat die van Google.
 
 ## Installeren
